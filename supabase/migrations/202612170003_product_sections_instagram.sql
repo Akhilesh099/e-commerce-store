@@ -27,18 +27,18 @@ CREATE POLICY product_categories_public_read
 
 INSERT INTO public.product_categories (slug, name, description, display_order)
 VALUES
-  ('home', 'KV Home', 'Candles and home fragrance', 1),
-  ('skin', 'KV Skin', 'Skincare', 2),
-  ('body', 'KV Body', 'Bath and personal care', 3),
-  ('hair', 'KV Hair', 'Haircare', 4),
-  ('wellness', 'KV Wellness', 'Relaxation and mindful living', 5),
-  ('nutrition', 'KV Nutrition', 'Natural food and beverages', 6),
-  ('living', 'KV Living', 'Sustainable home and everyday essentials', 7),
-  ('garden', 'KV Garden', 'Gardening and plant-based living', 8),
-  ('family', 'KV Family', 'Family and baby care', 9),
-  ('gifting', 'KV Gifting', 'Personal and corporate gifting', 10),
-  ('hospitality', 'KV Hospitality', 'Hotels, resorts, cafés and spas', 11),
-  ('rituals', 'KV Rituals', 'Daily routine collections', 12)
+  ('home', 'Home', 'Candles and home fragrance', 1),
+  ('skin', 'Skin', 'Skincare', 2),
+  ('body', 'Body', 'Bath and personal care', 3),
+  ('hair', 'Hair', 'Haircare', 4),
+  ('wellness', 'Wellness', 'Relaxation and mindful living', 5),
+  ('nutrition', 'Nutrition', 'Natural food and beverages', 6),
+  ('living', 'Living', 'Sustainable home and everyday essentials', 7),
+  ('garden', 'Garden', 'Gardening and plant-based living', 8),
+  ('family', 'Family', 'Family and baby care', 9),
+  ('gifting', 'Gifting', 'Personal and corporate gifting', 10),
+  ('hospitality', 'Hospitality', 'Hotels, resorts, cafés and spas', 11),
+  ('rituals', 'Rituals', 'Daily routine collections', 12)
 ON CONFLICT (slug) DO UPDATE
 SET name = EXCLUDED.name,
     description = EXCLUDED.description,
@@ -50,7 +50,7 @@ ALTER TABLE public.products
 
 UPDATE public.products
 SET category_slug = 'home',
-    category = 'KV Home'
+    category = 'Home'
 WHERE active = true
   AND category_slug IS NULL;
 

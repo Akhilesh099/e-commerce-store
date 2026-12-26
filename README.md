@@ -1,15 +1,15 @@
-# Krishn Vamika — Natural-Living E-commerce
+# E-commerce Store — Natural-Living E-commerce
 
-A Next.js storefront for Krishn Vamika's natural-living collections, currently
-featuring candles. Customers can browse products, add items to a cart, and
-record an order request before confirming it through Instagram messaging.
+A Next.js storefront for natural-living collections, currently featuring
+candles. Customers can browse products, add items to a cart, and record an
+order request before confirming it through Instagram messaging.
 
 ## Showcase
 
 The screenshots use local preview content; they contain no customer orders or
 admin data.
 
-![Krishn Vamika storefront](screenshots/storefront.png)
+![E-commerce Store storefront](screenshots/storefront.png)
 
 ![Product collection](screenshots/product-collection.png)
 

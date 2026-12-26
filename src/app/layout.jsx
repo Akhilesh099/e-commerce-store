@@ -6,7 +6,7 @@ import BrandIntro from '@/components/BrandIntro';
 import './globals.css';
 
 export const metadata = {
-  title: 'Krishn Vamika | Connecting Lives, Naturally',
+  title: 'E-commerce Store | Connecting Lives, Naturally',
   description: 'Thoughtful natural-living products and meaningful everyday experiences, beginning with handcrafted candles.',
 };
 
