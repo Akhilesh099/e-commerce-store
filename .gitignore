@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+build/
+.vercel/
+.env*
+!.env.local.example
+*.db
+*.sqlite
+*.pem
+*.log
+.DS_Store
+.vscode/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+/src/generated/prisma
